@@ -1,0 +1,1 @@
+[Data Fabric](../blob/main/data-fabric-reference-architecture.md)
