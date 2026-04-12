@@ -1,1 +1,1 @@
-[Data Fabric Reference Architecture](../blob/main/data-fabric-reference-architecture.md)
+[Data Fabric Reference Architecture](../blob/main/data-architecture/data-fabric-reference-architecture.md)
